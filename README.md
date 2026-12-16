@@ -28,7 +28,7 @@ A progressive web app that centralizes everything a pet owner needs — identity
 
 Pet owners in Tunisia struggle to access reliable veterinary services and lack tools to monitor their animals' safety and health:
 
-- **Real-time location tracking** — a lost or escaped pet is hard to find.
+- **no real-time location tracking** — a lost or escaped pet is hard to find.
 - **Scattered health information** — vaccinations, treatments and vet notes are kept on paper or not at all.
 - **Missed appointments and treatments** — no central place for reminders.
 - **Breed authenticity** — no trustworthy way to certify a pet's breed.
