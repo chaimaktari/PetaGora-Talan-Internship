@@ -24,18 +24,18 @@ A progressive web app that centralizes everything a pet owner needs — identity
 
 ---
 
-## 📌 Context & problem
+##  Context & problem
 
 Pet owners in Tunisia struggle to access reliable veterinary services and lack tools to monitor their animals' safety and health:
 
-- **No real-time location tracking** — a lost or escaped pet is hard to find.
+- **Real-time location tracking** — a lost or escaped pet is hard to find.
 - **Scattered health information** — vaccinations, treatments and vet notes are kept on paper or not at all.
 - **Missed appointments and treatments** — no central place for reminders.
 - **Breed authenticity** — no trustworthy way to certify a pet's breed.
 
 Existing solutions (local pet-care services, connected pet-care products) were analysed: they suffer from limited coverage, high cost or complex hardware, which justified an accessible, all-in-one platform.
 
-## ✅ Solution
+##  Solution
 
 PetaGora is a **progressive web app (PWA)** organised around three pillars plus trust and community features:
 
@@ -50,13 +50,13 @@ PetaGora is a **progressive web app (PWA)** organised around three pillars plus 
 | **Breed certification** | Veterinarians issue a **blockchain-based digital certificate** guaranteeing breed authenticity and traceability. |
 | **Accounts & security** | Sign-up / sign-in, e-mail password reset, role-based access; vets can only log in once approved by an administrator. |
 
-## 👥 Users & roles
+##  Users & roles
 
 - **Pet owner** — manages profiles and pets, tracks them live, defines safe zones, books vet appointments, requests breed certification.
 - **Veterinarian** — manages appointments, writes medical notes, fills the health passport, verifies breeds and issues certificates.
 - **Administrator** — manages users and vets, approves or rejects veterinarian registrations.
 
-## 🏗️ Architecture
+##  Architecture
 
 Layered architecture with a clear separation between UI, business logic and data:
 
@@ -79,7 +79,7 @@ Layered architecture with a clear separation between UI, business logic and data
 
 **Request flow:** React components call API services → REST controllers → business services → JPA repositories → MySQL.
 
-## ⭐ Technical highlights
+##  Technical highlights
 
 - **Real-time GPS tracking** — location data simulated with an **Express.js** service and rendered live on **Leaflet** maps, with geofenced safe zones and exit alerts.
 - **REST API with Spring Boot** — layered controllers / services / repositories, validated and documented with **Postman**.
@@ -88,7 +88,7 @@ Layered architecture with a clear separation between UI, business logic and data
 - **Blockchain traceability** — tamper-proof digital identity and breed certificate for each pet.
 - **Health dashboards** — temperature, heart rate and nutrition indicators visualised for owners.
 
-## 🧰 Tech stack
+##  Tech stack
 
 | Layer | Technologies |
 | --- | --- |
